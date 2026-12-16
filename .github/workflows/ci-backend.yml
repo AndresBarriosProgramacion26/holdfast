@@ -60,7 +60,7 @@ jobs:
             ./model/... \
             ./parser/... ./queryparser/... ./env/... ./assets/... \
             ./errorgroups/... ./vercel/... ./http/... ./alerts/... \
-            ./pricing/...
+            ./pricing/... ./storage/...
         env:
           ENVIRONMENT: test
 
